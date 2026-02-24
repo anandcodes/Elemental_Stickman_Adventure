@@ -1,0 +1,107 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ElementsContainer" type="HBoxContainer" parent="Control"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -400.0
+offset_top = 32.0
+offset_right = -32.0
+offset_bottom = 112.0
+grow_horizontal = 0
+theme_override_constants/separation = 20
+
+[node name="IconNone" type="ColorRect" parent="Control/ElementsContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(1, 1, 1, 0.5)
+
+[node name="Label" type="Label" parent="Control/ElementsContainer/IconNone"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "None"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconFire" type="ColorRect" parent="Control/ElementsContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(1, 0.3, 0.3, 0.5)
+
+[node name="Label" type="Label" parent="Control/ElementsContainer/IconFire"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Fire"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconWater" type="ColorRect" parent="Control/ElementsContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(0.3, 0.5, 1, 0.5)
+
+[node name="Label" type="Label" parent="Control/ElementsContainer/IconWater"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Water"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconWind" type="ColorRect" parent="Control/ElementsContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(0.6, 1, 0.6, 0.5)
+
+[node name="Label" type="Label" parent="Control/ElementsContainer/IconWind"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Wind"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconEarth" type="ColorRect" parent="Control/ElementsContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(0.7, 0.5, 0.3, 0.5)
+
+[node name="Label" type="Label" parent="Control/ElementsContainer/IconEarth"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Earth"
+horizontal_alignment = 1
+vertical_alignment = 1

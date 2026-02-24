@@ -1,0 +1,88 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/mobile_controls.gd" id="1_mobile"]
+
+[node name="MobileControls" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_mobile")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MoveLeft" type="TouchScreenButton" parent="Control"]
+position = Vector2(50, 850)
+scale = Vector2(3, 3)
+action = "move_left"
+
+[node name="ColorRect" type="ColorRect" parent="Control/MoveLeft"]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 1, 1, 0.3)
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control/MoveLeft"]
+offset_right = 40.0
+offset_bottom = 40.0
+text = "<"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MoveRight" type="TouchScreenButton" parent="Control"]
+position = Vector2(250, 850)
+scale = Vector2(3, 3)
+action = "move_right"
+
+[node name="ColorRect" type="ColorRect" parent="Control/MoveRight"]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 1, 1, 0.3)
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control/MoveRight"]
+offset_right = 40.0
+offset_bottom = 40.0
+text = ">"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jump" type="TouchScreenButton" parent="Control"]
+position = Vector2(1650, 850)
+scale = Vector2(3, 3)
+action = "jump"
+
+[node name="ColorRect" type="ColorRect" parent="Control/Jump"]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 1, 1, 0.3)
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control/Jump"]
+offset_right = 40.0
+offset_bottom = 40.0
+text = "JMP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Action" type="TouchScreenButton" parent="Control"]
+position = Vector2(1450, 850)
+scale = Vector2(3, 3)
+action = "interact"
+
+[node name="ColorRect" type="ColorRect" parent="Control/Action"]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 1, 1, 0.3)
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control/Action"]
+offset_right = 40.0
+offset_bottom = 40.0
+text = "ACT"
+horizontal_alignment = 1
+vertical_alignment = 1

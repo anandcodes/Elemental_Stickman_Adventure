@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/BaseLevel.tscn" id="1_level"]
+[ext_resource type="PackedScene" path="res://scenes/player/Player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/objects/WindFan.tscn" id="3_fan"]
+[ext_resource type="PackedScene" path="res://scenes/objects/LevelExit.tscn" id="4_exit"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_floor"]
+size = Vector2(3000, 200)
+
+[node name="Level4" instance=ExtResource("1_level")]
+
+[node name="PlayerSpawn" parent="." index="1"]
+position = Vector2(100, 500)
+
+[node name="Player" parent="." index="3" instance=ExtResource("2_player")]
+position = Vector2(100, 500)
+
+[node name="FloorPlaceholder" type="StaticBody2D" parent="." index="4"]
+position = Vector2(0, 600)
+collision_layer = 1
+collision_mask = 0
+
+[node name="PlaceholderRect" type="ColorRect" parent="FloorPlaceholder"]
+offset_left = -1000.0
+offset_right = 2000.0
+offset_bottom = 200.0
+color = Color(0.2, 0.2, 0.2, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FloorPlaceholder"]
+position = Vector2(500, 100)
+shape = SubResource("RectangleShape2D_floor")
+
+[node name="Objects" parent="." index="5"]
+
+[node name="WindFan" parent="Objects" instance=ExtResource("3_fan")]
+position = Vector2(400, 600)
+
+[node name="LevelExit" parent="Objects" instance=ExtResource("4_exit")]
+position = Vector2(600, 200)
+
+
+[node name="TutorialLabel" type="Label" parent="." index="6"]
+offset_left = 64.0
+offset_top = 400.0
+offset_right = 464.0
+offset_bottom = 440.0
+text = "Press 3 for WIND. Fans blow you up if in Wind form!"
+
